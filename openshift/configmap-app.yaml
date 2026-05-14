@@ -1,0 +1,21 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mortgage-api-config
+  labels:
+    app: mortgage-api
+data:
+  APP_NAME: "mortgage-mcp-enterprise"
+  ENVIRONMENT: "production"
+  API_HOST: "0.0.0.0"
+  API_PORT: "8000"
+  MOUNT_MCP_HTTP_ON_API: "true"
+  MCP_HTTP_MOUNT_PATH: "/mcp"
+  METADATA_DIR: "/app/metadata"
+  FAISS_INDEX_DIR: "/data/faiss"
+  GEMINI_MODEL_GENERATE: "gemini-2.0-flash"
+  GEMINI_MODEL_EMBED: "models/text-embedding-004"
+  RAG_TOP_K_DEFAULT: "8"
+  RAG_MIN_SCORE: "0.25"
+  EMBEDDING_DIMENSION: "768"
+  OTEL_SERVICE_NAME: "mortgage-api"

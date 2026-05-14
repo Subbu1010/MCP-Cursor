@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "metadata_id": "customer_profile_mock",
+  "active_version": "2026-05-01",
+  "versions": {
+    "2026-05-01": {
+      "sample_customers": [
+        {
+          "customer_id": "CUST-0001",
+          "display_name": "Sample Customer A",
+          "annual_income_usd": 185000,
+          "monthly_debts_usd": 950,
+          "fico_score": 742,
+          "employment_years": 6,
+          "state": "NY"
+        },
+        {
+          "customer_id": "CUST-0002",
+          "display_name": "Sample Customer B",
+          "annual_income_usd": 92000,
+          "monthly_debts_usd": 410,
+          "fico_score": 688,
+          "employment_years": 3,
+          "state": "TX"
+        }
+      ]
+    }
+  }
+}

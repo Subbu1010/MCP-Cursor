@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "metadata_id": "underwriting_thresholds",
+  "active_version": "2026-05-01",
+  "versions": {
+    "2026-05-01": {
+      "dti": {
+        "housing_ratio_max": 0.28,
+        "total_dti_max": 0.43,
+        "exceptions": { "requires_manual_review_above": 0.36 }
+      },
+      "ltv": {
+        "purchase_max": 0.97,
+        "cash_out_refinance_max": 0.8
+      },
+      "credit_bands": [
+        { "min_fico": 760, "pricing_adj_apr": -0.125 },
+        { "min_fico": 700, "pricing_adj_apr": 0.0 },
+        { "min_fico": 620, "pricing_adj_apr": 0.375 }
+      ]
+    }
+  }
+}

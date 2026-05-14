@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "metadata_id": "interest_rate_sheet",
+  "active_version": "2026-05-01",
+  "versions": {
+    "2026-05-01": {
+      "as_of": "2026-05-13T00:00:00Z",
+      "products": [
+        {
+          "product_code": "FIXED_30",
+          "description": "30-Year Fixed Conforming",
+          "base_rate_apr": 6.875,
+          "points_default": 0.0,
+          "lock_days": [45, 60],
+          "region_adjustments": { "default": 0.0, "high_cost": 0.125 }
+        },
+        {
+          "product_code": "ARM_5_1",
+          "description": "5/1 ARM Conforming",
+          "initial_rate_apr": 6.25,
+          "margin": 2.75,
+          "index": "SOFR_30D",
+          "caps": { "initial": 2.0, "periodic": 2.0, "lifetime": 5.0 }
+        }
+      ]
+    }
+  }
+}

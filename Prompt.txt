@@ -1,0 +1,313 @@
+You are a Principal Solution Architect and Senior Python Engineer specialized in AI, MCP (Model Context Protocol), RAG architecture, banking systems, and enterprise mortgage platforms.
+
+Your task is to DESIGN FIRST and DO NOT generate the codebase immediately.
+
+I want to build an enterprise-grade MCP Server for a Mortgage Calculator platform for Citibank-style mortgage processing workflows.
+
+The implementation stack should use:
+
+- Python 3.12+
+- MCP Server architecture
+- Google Gemini models for LLM
+- FAISS as vector database
+- RAG (Retrieval-Augmented Generation)
+- FastAPI for APIs
+- Pydantic models
+- LangChain or lightweight orchestration framework
+- Docker containers
+- OpenShift/Kubernetes deployment ready architecture
+- JWT/OAuth2 authentication
+- Swagger/OpenAPI documentation
+- Enterprise logging and monitoring support
+
+====================================================
+BUSINESS REQUIREMENTS
+====================================================
+
+The system should simulate and support a modern mortgage workflow similar to Citibank mortgage processing systems.
+
+Explore and model the following mortgage business capabilities:
+
+1. Mortgage Eligibility Calculation
+2. Loan Affordability Analysis
+3. EMI / Monthly Payment Calculation
+4. Interest Rate Analysis
+5. Debt-to-Income (DTI) validation
+6. Loan-to-Value (LTV) validation
+7. Credit Score Evaluation
+8. Mortgage Product Recommendation
+9. Adjustable vs Fixed Rate Comparison
+10. Pre-Approval Workflow
+11. Underwriting Assistant
+12. Mortgage Document Q&A using RAG
+13. Mortgage Policy Retrieval
+14. Regulatory Compliance Assistant
+15. Risk Classification
+16. Escrow Estimation
+17. Tax and Insurance Estimation
+18. Closing Cost Estimation
+19. Mortgage Refinance Analysis
+20. Loan Amortization Schedule Generation
+
+====================================================
+IMPORTANT IMPLEMENTATION REQUIREMENTS
+====================================================
+
+1. FIRST PHASE ONLY:
+   - DO NOT generate the codebase yet
+   - ONLY provide:
+     - Overall Architecture
+     - Component Design
+     - Folder Structure
+     - MCP Design
+     - API Specifications
+     - RAG Design
+     - Deployment Design
+     - Security Design
+     - Data Flow
+     - Sequence Diagrams
+     - Database Strategy
+     - Vector Embedding Strategy
+     - Gemini Integration Strategy
+     - FAISS Storage Strategy
+     - Enterprise Design Considerations
+
+2. AFTER architecture is approved:
+   - Then generate the full production-ready codebase
+
+====================================================
+MCP SERVER REQUIREMENTS
+====================================================
+
+Design the MCP server so that external AI tools and applications can consume the mortgage services.
+
+The MCP server should expose tools/functions such as:
+
+- calculate_mortgage
+- calculate_emi
+- get_interest_rates
+- validate_dti
+- validate_ltv
+- generate_amortization
+- mortgage_policy_search
+- mortgage_document_qa
+- refinance_analysis
+- underwriting_summary
+- risk_assessment
+- eligibility_check
+- escrow_estimation
+
+Each MCP tool should include:
+- Tool description
+- Input schema
+- Output schema
+- Validation rules
+- Sample payloads
+- Error handling strategy
+
+====================================================
+RAG REQUIREMENTS
+====================================================
+
+Use FAISS as vector database.
+
+The RAG system should support:
+- Mortgage policy documents
+- Banking SOPs
+- Regulatory guidelines
+- FAQ documents
+- Mortgage underwriting rules
+- Compliance documents
+- Customer education documents
+
+Use Google Gemini Embedding model for embeddings.
+
+Design:
+- Document ingestion pipeline
+- Chunking strategy
+- Metadata tagging
+- Embedding generation
+- Vector indexing
+- Semantic retrieval
+- Context injection
+- Response generation
+- Citation strategy
+
+====================================================
+API REQUIREMENTS
+====================================================
+
+Generate API specifications for:
+
+1. Mortgage Calculation APIs
+2. Customer APIs
+3. Loan Evaluation APIs
+4. Underwriting APIs
+5. RAG Search APIs
+6. MCP Tool APIs
+7. Admin APIs
+8. Health Check APIs
+
+For EACH API provide:
+- Endpoint
+- HTTP method
+- Request schema
+- Response schema
+- Sample JSON request
+- Sample JSON response
+- Error scenarios
+- Metadata file design
+
+====================================================
+METADATA FILE REQUIREMENTS
+====================================================
+
+For EVERY API and MCP tool:
+- Generate sample metadata JSON/YAML files
+- Include mock/sample data
+- Include placeholder data
+- Include schema definitions
+
+I will replace these later with actual bank APIs.
+
+Example:
+- metadata/
+    - mortgage_calculator_metadata.json
+    - underwriting_metadata.json
+    - interest_rate_metadata.json
+    - customer_profile_metadata.json
+
+====================================================
+SECURITY REQUIREMENTS
+====================================================
+
+Include enterprise banking-grade security design:
+
+- OAuth2/JWT
+- RBAC
+- API Gateway integration
+- Secrets management
+- Encryption at rest
+- Encryption in transit
+- Audit logging
+- PII masking
+- Rate limiting
+- OpenShift secrets/config maps
+- Secure prompt handling
+- LLM guardrails
+
+====================================================
+OPENSHIFT REQUIREMENTS
+====================================================
+
+The architecture must be deployable in OpenShift.
+
+Include:
+- Dockerfile strategy
+- OpenShift deployment YAML
+- ConfigMaps
+- Secrets
+- Horizontal scaling
+- Resource limits
+- Health probes
+- CI/CD design
+- Image strategy
+- Logging strategy
+- Monitoring strategy
+
+====================================================
+OBSERVABILITY REQUIREMENTS
+====================================================
+
+Include:
+- Structured logging
+- Correlation IDs
+- OpenTelemetry
+- Prometheus metrics
+- Grafana dashboards
+- Distributed tracing
+- MCP request monitoring
+- Gemini API monitoring
+
+====================================================
+POLICY DOCUMENT REQUIREMENTS
+====================================================
+
+Generate sample enterprise policy documents for:
+- Mortgage eligibility policy
+- Underwriting policy
+- Loan approval policy
+- Risk assessment policy
+- Compliance policy
+- AI usage policy
+- RAG governance policy
+- Data retention policy
+- MCP usage policy
+
+====================================================
+ARCHITECTURE OUTPUT FORMAT
+====================================================
+
+Generate the response in the following structure:
+
+1. Executive Summary
+2. Business Workflow
+3. End-to-End System Architecture
+4. MCP Architecture
+5. Component Diagram
+6. API Architecture
+7. RAG Architecture
+8. Gemini Integration Design
+9. FAISS Vector Design
+10. Mortgage Workflow Design
+11. Security Architecture
+12. OpenShift Deployment Architecture
+13. CI/CD Architecture
+14. Observability Architecture
+15. Folder Structure
+16. Metadata Strategy
+17. Sample Metadata Files
+18. Policy Document Templates
+19. Sequence Diagrams
+20. Scalability Considerations
+21. Future Enhancements
+22. Risks and Mitigations
+23. Final Recommendations
+
+====================================================
+IMPORTANT CONSTRAINTS
+====================================================
+
+- Enterprise-grade design only
+- Banking industry standards
+- Production-ready architecture
+- Modular and scalable
+- Clean architecture principles
+- Microservice-friendly
+- AI-first design
+- MCP compliant
+- OpenShift compatible
+- High security
+- Future extensibility
+- Avoid hardcoded values
+- Use configuration-driven design
+
+====================================================
+FINAL INSTRUCTION
+====================================================
+
+DO NOT generate source code yet.
+
+ONLY generate:
+- Architecture
+- Design
+- Specifications
+- Folder structures
+- Metadata examples
+- Policy document templates
+- API contracts
+- Sequence diagrams
+- Deployment design
+
+At the end ask:
+“Please review the architecture and confirm before I generate the complete production-ready codebase.”

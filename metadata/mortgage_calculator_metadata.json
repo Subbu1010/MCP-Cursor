@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "metadata_id": "mortgage_calculator",
+  "active_version": "2026-05-01",
+  "versions": {
+    "2026-05-01": {
+      "rounding": "HALF_EVEN",
+      "payment_frequency_default": "MONTHLY",
+      "day_count_convention": "ACT_360",
+      "emi_formula": "standard_amortizing",
+      "max_term_months": 360,
+      "min_principal_usd": 50000,
+      "max_principal_usd": 2000000
+    }
+  }
+}
